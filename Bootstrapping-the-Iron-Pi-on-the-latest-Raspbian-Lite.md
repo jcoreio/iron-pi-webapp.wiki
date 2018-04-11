@@ -16,4 +16,8 @@ Instructions for programming the Iron Pi (referred to as the "target" here) from
 - Flash the image:
   - `sudo dd if=<PATH TO DOWNLOADED RASPBIAN LITE IMAGE> of=/dev/sd<DRIVE_LETTER> bs=4MiB`
   - Example: `sudo dd if=~/2017-11-29-raspbian-stretch-lite.img of=/dev/sda bs=4MiB`
-
+- Unplug and re-plug the USB cable between the Iron Pi and the host device, which should cause the flashed volumes to mount at `/media/pi` on the host device
+- Create a file on the target `/boot` volume that enables SSH:
+  - `touch /media/pi/boot/ssh`
+- Disconnect the USB cable from the Iron Pi's 'CPU' port, and power cycle the Iron Pi
+  - **CAUTION:** the Iron Pi will now be accessible via SSH with default OS username `pi` and password `raspberry`. Make sure you complete the setup process to secure the device before connecting it to a production network.
