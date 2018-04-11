@@ -1,3 +1,5 @@
+These instructions will guide you through the process of flashing the latest stock Raspbian Lite to an Iron Pi, and then installing the Iron Pi software.
+
 ### Flash the Iron Pi
 
 Instructions for programming the Iron Pi (referred to as the "target" here) from any other Raspberry Pi compatible device (referred to as the "host" here):
